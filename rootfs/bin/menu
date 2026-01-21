@@ -1,0 +1,56 @@
+#!/bin/sh
+
+while true; do
+clear
+echo "====== BFA²OS MENU ======"
+echo "1. System Info"
+echo "2. Process Monitor"
+echo "3. Memory Info"
+echo "4. Shell"
+echo "0. Shutdown"
+echo "========================="
+echo -n "Pilih: "
+read pilih
+
+case $pilih in
+1)
+clear
+sysinfo
+echo ""
+echo "Tekan ENTER untuk kembali ke menu..."
+read
+;;
+2)
+clear
+echo "=== Process Monitor ==="
+ps
+echo ""
+echo "Tekan ENTER untuk kembali ke menu..."
+read
+;;
+3)
+clear
+echo "=== Memory Information ==="
+free -h
+echo ""
+echo "Tekan ENTER untuk kembali ke menu..."
+read
+;;
+4)
+clear
+echo "Masuk ke shell."
+echo "Ketik 'exit' untuk kembali ke menu."
+/bin/sh
+;;
+0)
+echo "Mematikan sistem..."
+sleep 1
+reboot -f
+;;
+*)
+echo "Pilihan tidak valid"
+sleep 1
+;;
+esac
+done
+

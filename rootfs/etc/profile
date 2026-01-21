@@ -1,0 +1,2 @@
+export PATH=/bin:/sbin:/usr/bin:/usr/sbin
+export PS1="\[\e[1;32m\][BFA²OS@\h \W]\$ \[\e[0m\]"

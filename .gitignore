@@ -1,4 +1,7 @@
-build/
+build/*
+kernel/*
 *.img
 *.iso
-*.o
+*.cpio
+*.gz
+
